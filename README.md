@@ -38,6 +38,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
+| [0148-sort-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0237-delete-node-in-a-linked-list) |
@@ -50,6 +51,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0148-sort-list) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -58,6 +60,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -65,6 +68,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0160-intersection-of-two-linked-lists) |
 ## Tree
 |  |
@@ -94,4 +98,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
+## Sorting
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
