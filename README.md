@@ -37,6 +37,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0141-linked-list-cycle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0141-linked-list-cycle) |
@@ -55,6 +56,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0023-merge-k-sorted-lists) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0148-sort-list) |
 ## Heap (Priority Queue)
 |  |
@@ -79,6 +81,7 @@
 ## Tree
 |  |
 | ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 ## Depth-First Search
@@ -94,6 +97,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 ## Design
@@ -113,4 +117,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0142-linked-list-cycle-ii) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 <!---LeetCode Topics End-->
