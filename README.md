@@ -24,6 +24,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -101,11 +102,13 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -121,6 +124,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
+| [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -142,4 +146,12 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0002-add-two-numbers) |
+## Queue
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
+## Iterator
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
 <!---LeetCode Topics End-->
