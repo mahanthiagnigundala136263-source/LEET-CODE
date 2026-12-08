@@ -24,6 +24,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0071-simplify-path) |
 | [0227-basic-calculator-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0227-basic-calculator-ii) |
 | [0316-remove-duplicate-letters](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0316-remove-duplicate-letters) |
@@ -31,6 +32,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
@@ -51,6 +53,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0032-longest-valid-parentheses) |
 ## Sliding Window
 |  |
 | ------- |
@@ -216,6 +219,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
 ## Matrix
