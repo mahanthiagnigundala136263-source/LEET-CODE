@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0001-two-sum) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Hash Table
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0232-implement-queue-using-stacks) |
@@ -158,6 +160,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0002-add-two-numbers) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0227-basic-calculator-ii) |
 ## Queue
 |  |
