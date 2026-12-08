@@ -10,6 +10,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0160-intersection-of-two-linked-lists) |
 ## String
 |  |
@@ -36,6 +37,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0237-delete-node-in-a-linked-list) |
@@ -84,4 +86,12 @@
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
