@@ -36,6 +36,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0025-reverse-nodes-in-k-group) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0086-partition-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
@@ -75,6 +76,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0142-linked-list-cycle-ii) |
