@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0232-implement-queue-using-stacks](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0316-remove-duplicate-letters) |
 | [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
@@ -130,6 +131,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
+| [0232-implement-queue-using-stacks](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0232-implement-queue-using-stacks) |
 | [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
 ## Doubly-Linked List
 |  |
@@ -155,6 +157,7 @@
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0232-implement-queue-using-stacks) |
 | [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
 ## Iterator
 |  |
