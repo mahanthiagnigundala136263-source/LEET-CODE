@@ -27,6 +27,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0143-reorder-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0144-binary-tree-preorder-traversal) |
@@ -119,6 +120,7 @@
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
@@ -129,6 +131,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
@@ -143,6 +146,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0116-populating-next-right-pointers-in-each-node) |
