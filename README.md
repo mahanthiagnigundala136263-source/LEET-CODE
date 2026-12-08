@@ -44,6 +44,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0232-implement-queue-using-stacks) |
@@ -171,6 +172,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0146-lru-cache) |
+| [0155-min-stack](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0232-implement-queue-using-stacks) |
 | [0341-flatten-nested-list-iterator](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0341-flatten-nested-list-iterator) |
