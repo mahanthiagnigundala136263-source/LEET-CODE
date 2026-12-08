@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0001-two-sum) |
+| [0084-largest-rectangle-in-histogram](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Hash Table
@@ -28,6 +29,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -202,6 +204,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0316-remove-duplicate-letters) |
 ## Dynamic Programming
@@ -212,4 +215,8 @@
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
