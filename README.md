@@ -36,11 +36,13 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0160-intersection-of-two-linked-lists) |
+| [0203-remove-linked-list-elements](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0237-delete-node-in-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0025-reverse-nodes-in-k-group) |
+| [0203-remove-linked-list-elements](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0203-remove-linked-list-elements) |
 ## Divide and Conquer
 |  |
 | ------- |
