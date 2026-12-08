@@ -32,6 +32,7 @@
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0237-delete-node-in-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
