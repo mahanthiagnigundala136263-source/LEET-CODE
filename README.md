@@ -10,6 +10,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0160-intersection-of-two-linked-lists) |
 ## String
 |  |
 | ------- |
@@ -33,6 +34,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0237-delete-node-in-a-linked-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0237-delete-node-in-a-linked-list) |
 ## Recursion
 |  |
@@ -54,4 +56,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0023-merge-k-sorted-lists) |
+## Two Pointers
+|  |
+| ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0160-intersection-of-two-linked-lists) |
 <!---LeetCode Topics End-->
