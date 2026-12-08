@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0001-two-sum) |
+| [0042-trapping-rain-water](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -30,6 +31,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
@@ -114,6 +116,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0086-partition-list) |
@@ -206,12 +209,14 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0316-remove-duplicate-letters) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/mahanthiagnigundala136263-source/LEET-CODE/tree/master/0085-maximal-rectangle) |
 ## Matrix
 |  |
